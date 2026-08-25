@@ -8,8 +8,8 @@
 
 Pamukkale Üniversitesi Dijital Oyun Geliştirme ve Tasarım Topluluğu **(PAÜ Gamelab)**'ın canlıda yayında olan resmi tanıtım sitesinin canlıya alınmadan önceki bir görünümü (snapshot). 
 
-🔗 **Canlı Site:** [[PAÜ Gamelab](https://paugamelab.com/)]
-👤 **Rol:** Frontend ve Backend Geliştirici (Frontend + İçerik Altyapısı)
+🔗 **Canlı Site:** [PAÜ Gamelab](https://paugamelab.com/) <br>
+👤 **Rol:** Frontend ve Backend Geliştirici (Frontend + İçerik Altyapısı) <br>
 🛠️ **Durum:** Production — aktif kullanımda
 
 ## Öne Çıkanlar
