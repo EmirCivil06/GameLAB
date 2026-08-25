@@ -6,18 +6,18 @@
 ![PocketBase](https://img.shields.io/badge/PocketBase-Backend-B8DBE4?logo=pocketbase&logoColor=black)
 ![ESLint](https://img.shields.io/badge/ESLint-9-4B32C3?logo=eslint&logoColor=white)
 
-Pamukkale Üniversitesi Dijital Oyun Geliştirme ve Tasarım Topluluğu **(PAÜ Gamelab)**'ın canlıda yayında olan resmi tanıtım sitesi. Tasarımdan deploy'a kadar tüm süreç tarafımdan, tek geliştirici olarak yürütülmüştür.
+Pamukkale Üniversitesi Dijital Oyun Geliştirme ve Tasarım Topluluğu **(PAÜ Gamelab)**'ın canlıda yayında olan resmi tanıtım sitesinin canlıya alınmadan önceki bir görünümü (snapshot). 
 
-🔗 **Canlı Site:** [[buraya-canlı-site-linki](https://paugamelab.com/)]
-👤 **Rol:** Solo Geliştirici (Frontend + İçerik Altyapısı)
+🔗 **Canlı Site:** [[PAÜ Gamelab](https://paugamelab.com/)]
+👤 **Rol:** Frontend ve Backend Geliştirici (Frontend + İçerik Altyapısı)
 🛠️ **Durum:** Production — aktif kullanımda
 
 ## Öne Çıkanlar
 
-- **Headless içerik yönetimi:** Duyuru, etkinlik ve proje içeriklerini koda gömmek yerine **PocketBase**'i backend olarak entegre ettim; topluluk yöneticileri kod değişikliği veya yeniden deploy gerekmeden içerik ekleyip güncelleyebiliyor.
-- **Sıfırdan slider bileşeni:** Hazır bir kütüphaneye bağımlı kalmak yerine, fare ve dokunmatik sürüklemeyi (drag threshold ile) destekleyen, sonsuz döngülü bir Carousel bileşenini kendim yazdım.
+- **Headless içerik yönetimi:** Duyuru, etkinlik ve proje içeriklerini koda gömmek yerine **PocketBase**'i backend olarak entegre ettim; topluluk yöneticileri kod değişikliği veya yeniden deploy gerekmeden veri tabanına içerik ekleyip güncelleyebiliyor.
+- **Sıfırdan slider bileşeni:** Hazır bir kütüphaneye bağımlı kalmak yerine, fare ve dokunmatik sürüklemeyi (drag threshold ile) destekleyen, sonsuz döngülü bir Carousel bileşenine sahip.
 - **Uçtan uca akışkan responsive tasarım:** Sabit Tailwind breakpoint'leri yerine, arayüzün tamamında `clamp()` tabanlı akışkan boyutlandırma kullanarak tüm ekran genişliklerinde tutarlı bir görünüm sağladım.
-- **Performans odaklı yükleme:** `React.lazy` + `Suspense` ile Carousel bileşenini code-splitting'e tabi tutarak ilk sayfa yükleme boyutunu küçülttüm.
+- **Performans odaklı yükleme:** `React.lazy` + `Suspense` ile Carousel bileşenini code-splitting'e tabi tutarak ilk sayfa yükleme boyutu küçültüldü.
 - **Kod/içerik ayrımı:** Navigasyon menüsü ve sosyal medya bağlantıları, doğrudan JSX içine gömülmek yerine merkezi bir JSON konfigürasyon dosyasından (`component-config.json`) besleniyor.
 - **Tür bazlı dinamik UI:** Duyuru kartları, PocketBase'den gelen `Type` alanına göre çalışma zamanında farklı renk şemalarıyla render ediliyor.
 
@@ -92,6 +92,15 @@ npm run dev
 - PocketBase bağlantı adresini ortam değişkenine (`VITE_POCKETBASE_URL`) taşımak
 - Kullanılmayan bağımlılıkları (`react-router-dom`, `react-select`) temizlemek
 - Placeholder görseli `public/`'ten `src/assets`'e taşımak
+
+## Katkıda Bulunanlar
+
+Katkıda bulunanlara teşekkürlerimi sunuyorum.
+| Kişi | Rol |
+| --- | --- |
+| Yusuf Enes Metin | Deployment |
+| Semih Bahadır Biçer | Frontend Tasarımı |
+| Ali Arhan Çatalbaş | Moderatörlük |
 
 ## Topluluk
 
