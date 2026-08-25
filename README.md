@@ -98,9 +98,9 @@ npm run dev
 Katkıda bulunanlara teşekkürlerimi sunuyorum.
 | Kişi | Rol |
 | --- | --- |
-| Yusuf Enes Metin | Deployment |
-| Semih Bahadır Biçer | Frontend Tasarımı |
-| Ali Arhan Çatalbaş | Moderatörlük |
+| [Yusuf Enes Metin](https://github.com/0xREISUB) | Deployment |
+| [Semih Bahadır Biçer](https://github.com/Semi-Bicer) | Frontend Tasarımı |
+| [Ali Arhan Çatalbaş](https://github.com/a-arhanc) | Moderatörlük |
 
 ## Topluluk
 
